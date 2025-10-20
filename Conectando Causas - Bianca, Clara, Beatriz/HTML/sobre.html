@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" href="../Imagens/logo.jfif" />
+  <link rel="stylesheet" href="../CSS/estilo05.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <title>Sobre</title>
+</head>
+
+<body>
+  <header>
+    <nav id="menu">
+      <ul>
+        <li><a href="../HTML/index.html">HOME</a></li>
+        <li><a href="../HTML/Serviços.html">SERVIÇOS</a></li>
+        <li><a href="../HTML/parceiros.html">PARCEIROS</a></li>
+        <li><a href="../HTML/blog.html">BLOG</a></li>
+        <li><a href="../HTML/sobre.html" class="ativo">SOBRE</a></li>
+        <li><a href="../HTML/faq.html">FAQ</a></li>
+        <li><a href="../HTML/contato.html">CONTATO</a></li>
+      </ul>
+    </nav>
+
+    <section class="hero">
+      <figure>
+        <img class="logo" src="../Imagens/logo.png" alt="duas mãos se cumprimentando" />
+      </figure>
+      <div class="texto-hero">
+        <h1>Conectando Causas</h1>
+        <h2>Mãos que ajudam, corações que transformam</h2>
+      </div>
+    </section>
+  </header>
+
+  <main>
+    <section class="slogan">
+      <h3>Sobre o Projeto</h3>
+    </section>
+
+    <section class="sobre-conteudo">
+      <p>
+        O projeto foi idealizado e desenvolvido pelas alunas <strong>Bianca Santos</strong>,
+        <strong>Clara Oliveira</strong> e <strong>Beatriz Santos</strong> durante o segundo módulo do curso técnico em Informática
+        pela <em>Etec Alberto Santos Dumont</em>. A iniciativa surgiu do desejo de gerar impacto positivo através do voluntariado.
+      </p>
+
+      <p>
+        Segundo uma pesquisa do IBGE (2022), apenas 4,2% dos brasileiros praticam voluntariado. Ainda que esse número esteja crescendo,
+        é baixo se comparado a outros países. Isso mostra a importância de conscientizar e informar mais pessoas sobre os benefícios
+        e oportunidades do voluntariado.
+      </p>
+
+      <p>
+        O projeto busca divulgar de forma acessível o papel do voluntariado, explorando seus desafios e impactos comunitários.
+        Incentiva o engajamento social, a empatia e a construção de uma sociedade mais solidária.
+      </p>
+
+      <p>
+        Com isso, as alunas esperam despertar o interesse de jovens e adultos, fortalecendo o senso de pertencimento e cidadania ativa.
+      </p>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 Conectando Causas. Todos os direitos reservados.</p>
+  </footer>
+
+  <button id="backToTop" title="Voltar ao topo">
+    <i class="fas fa-arrow-up"></i>
+  </button>
+
+  <script>
+    const backToTop = document.getElementById("backToTop");
+
+    window.onscroll = () => {
+      if (document.body.scrollTop > 100 || document.documentElement.scrollTop > 100) {
+        backToTop.style.display = "block";
+      } else {
+        backToTop.style.display = "none";
+      }
+    };
+
+    backToTop.onclick = () => {
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    };
+  </script>
+</body>
+</html

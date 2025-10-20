@@ -1,0 +1,111 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #e6eef5;
+    font-family: 'Open Sans', sans-serif;
+    color: #333;
+  }
+
+
+#menu ul {
+    display: flex;
+    justify-content: center;
+    background-color: #0077cc;
+    padding: 15px 0;
+    list-style: none;
+}
+
+#menu ul li {
+    margin: 0 15px;
+}
+
+#menu ul li a {
+    color: white;
+    text-decoration: none;
+    font-weight: 600;
+    padding: 8px 15px;
+    border-radius: 5px;
+    transition: background-color 0.3s;
+}
+
+#menu ul li a:hover,
+#menu ul li a.ativo {
+    background-color: #005fa3;
+}
+
+.hero {
+    display: flex;
+    align-items: center;
+    padding: 40px 20px;
+    background-color: #e6f1fb;
+}
+
+.hero .logo {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-right: 30px;
+}
+
+.texto-hero h1 {
+    font-size: 42px;
+    color: #0077cc;
+}
+
+.texto-hero h2 {
+    font-size: 24px;
+    color: #33aa88;
+    margin-top: 10px;
+}
+
+.slogan {
+    background-color: #0077cc;
+    color: white;
+    padding: 15px 0;
+    text-align: center;
+}
+
+.slogan h3 {
+    font-size: 32px;
+}
+
+.bloco-servico {
+    display: flex;
+    flex-wrap: wrap;
+    margin: 40px auto;
+    max-width: 1100px;
+    padding: 0 20px;
+    align-items: center;
+}
+
+.imagem-servico {
+    flex: 1;
+    min-width: 280px;
+    margin-right: 20px;
+    text-align: center;
+}
+
+.imagem-servico img {
+    width: 100%;
+    max-width: 400px;
+    height: auto;
+    border-radius: 12px;
+    object-fit: cover;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+.texto-servico {
+    flex: 1;
+    min-width: 280px;
+}
+
+.texto-servico h4 {
+    font-size: 24px;
+   
+}

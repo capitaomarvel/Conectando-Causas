@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contato - Conectando Causas</title>
+    <link rel="icon" href="../Imagens/logo.jfif" />
+    <link rel="stylesheet" href="../CSS/estilo07.css" />
+
+    <script>
+        function Enviar(event) {
+            event.preventDefault(); 
+
+            let nome = document.getElementById("nomeid").value.trim();
+            let fone = document.getElementById("foneid").value.trim();
+            let email = document.getElementById("emailid").value.trim();
+
+            if (nome !== "" && fone !== "" && email !== "") {
+                alert('Obrigado sr(a) ' + nome + ', os seus dados foram encaminhados com sucesso!');
+                document.forms["meu_form"].reset(); 
+            } else {
+                alert('ATENÇÃO! É preciso preencher TODOS os campos para os dados serem encaminhados!');
+            }
+        }
+    </script>
+</head>
+
+<body>
+    <header>
+        <nav id="menu">
+            <ul>
+                <li><a href="../HTML/index.html">HOME</a></li>
+                <li><a href="../HTML/Serviços.html">SERVIÇOS</a></li>
+                <li><a href="../HTML/parceiros.html">PARCEIROS</a></li>
+                <li><a href="../HTML/blog.html">BLOG</a></li>
+                <li><a href="../HTML/sobre.html">SOBRE</a></li>
+                <li><a href="../HTML/faq.html">FAQ</a></li>
+                <li><a href="../HTML/contato.html" class="ativo">CONTATO</a></li>
+            </ul>
+        </nav>
+        <section class="principal">
+            <section class="secao_logo">
+                <figure>
+                    <img src="../Imagens/logo.png" alt="duas mãos se cumprimentando" />
+                </figure>
+            </section>
+            <section class="secao_titulo">
+                <h1>Conectando Causas</h1>
+                <h2>Mãos que ajudam, corações que transformam</h2>
+            </section>
+        </section>
+        <hr />
+    </header>
+
+    <main>
+        <section class="slogan">Contato</section>
+
+        <form name="meu_form" onsubmit="Enviar(event)">
+            <h1>Entre em contato :</h1>
+
+            <label for="nomeid">Nome Completo</label>
+            <input type="text" id="nomeid" placeholder="Maria da Silva" required name="nome" />
+
+            <label for="foneid">Telefone</label>
+            <input type="tel" id="foneid" placeholder="(xx)xxxxx-xxxx" required name="fone" />
+
+            <label for="emailid">E-mail</label>
+            <input type="email" id="emailid" placeholder="Fulano@email.com" required name="email" />
+
+            <label for="opiniao">Opinião</label>
+            <textarea name="opiniao" id="opiniao" placeholder="Digite aqui sua opinião..."></textarea>
+
+            <input type="submit" class="enviar" value="Enviar" />
+        </form>
+
+      
+        <section class="fale_conosco">
+            <h2>Fale Conosco</h2>
+            <p>Estamos à disposição para conversar com você! Siga-nos nas redes sociais ou nos envie uma mensagem:</p>
+            <div class="icones_redes">
+            
+                <a href="https://www.instagram.com/seuperfil" target="_blank">
+                    <figure class="secao_redes">
+                        <img src="../Imagens/black_15047119-removebg-preview.png" alt="logo do Instagram" />
+                    </figure>
+                </a>
+             
+                <a href="https://wa.me/55xxxxxxxxxxx" target="_blank">
+                    <figure class="secao_redes">
+                        <img src="../Imagens/whatsapp_4494470-removebg-preview.png" alt="logo do WhatsApp" />
+                    </figure>
+                </a>
+            </div>
+        </section>
+    </main>
+
+    <hr />
+    <footer>
+        © 2025 conectando causas – Todos os direitos reservados. <br />
+        Desenvolvido com propósito e amor ao próximo.
+    </footer>
+</body>
+</html>

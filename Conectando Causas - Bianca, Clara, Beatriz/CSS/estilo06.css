@@ -1,0 +1,166 @@
+*{
+
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Open Sans', sans-serif;
+  background-color: #f5f8fc;
+  color: #333;
+}
+
+
+#menu ul {
+  display: flex;
+  justify-content: center;
+  background-color: #0077cc;
+  padding: 15px 0;
+  list-style: none;
+}
+
+#menu ul li {
+  margin: 0 15px;
+}
+
+#menu ul li a {
+  color: white;
+  text-decoration: none;
+  font-weight: 600;
+  padding: 8px 15px;
+  border-radius: 5px;
+  transition: background-color 0.3s;
+}
+
+#menu ul li a:hover,
+#menu ul li a.ativo {
+  background-color: #005fa3;
+}
+
+
+.hero {
+  display: flex;
+  align-items: center;
+  padding: 40px 20px;
+  background-color: #e6f1fb;
+}
+
+.logo {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-right: 30px;
+}
+
+
+.texto-hero h1 {
+  font-size: 42px;
+  color: #0077cc;
+}
+
+.texto-hero h2 {
+  font-size: 24px;
+  color: #33aa88;
+  margin-top: 10px;
+}
+
+
+.slogan {
+  background-color: #0077cc;
+  color: white;
+  padding: 15px 0;
+  text-align: center;
+}
+
+.slogan h3 {
+  font-size: 32px;
+  font-family: 'Times New Roman', Times, serif;
+}
+
+
+.bloco-servico {
+  max-width: 1100px;
+  margin: 40px auto;
+  padding: 0 20px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 30px;
+  justify-content: center;
+}
+
+
+.projeto {
+  background-color: white;
+  border: 2px solid #0077cc; 
+  border-radius: 12px;
+  padding: 20px;
+  flex: 1 1 400px;
+  box-shadow: 0 3px 6px rgba(0, 0, 0, 0.1);
+  transition: box-shadow 0.3s ease;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.projeto:hover {
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+}
+
+.projeto h4 {
+  color: #0077cc; 
+  font-size: 28px;
+  margin-bottom: 15px;
+  text-align: center;
+}
+
+.projeto p {
+  font-size: 18px;
+  line-height: 1.5;
+  font-family: 'Times New Roman', Times, serif;
+  text-align: justify;
+  flex-grow: 1; 
+}
+
+
+footer {
+  background-color: #e6f1fb;
+  padding: 20px 0;
+  text-align: center;
+  font-size: 14px;
+  color: #555;
+  margin-top: 40px;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+details summary {
+cursor: pointer;
+font-weight: bold;
+padding: 10px 15px;
+background-color: #f1f1f1;
+border-radius: 8px;
+margin: 5px 0;
+transition: background-color 0.3s ease;
+list-style: none; 
+}
+
+
+details summary:hover {
+background-color: #e0e0e0;
+}
+
+
+details[open] summary {
+background-color: #d1e7dd;
+color: #0f5132;
+}
+
+
+details p {
+padding: 10px 15px;
+margin: 0;
+background-color: #fafafa;
+border-left: 3px solid #0f5132;
+border-radius: 0 0 8px 8px;
+}

@@ -1,0 +1,202 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #e6eef5;
+    font-family: 'Open Sans', sans-serif;
+    color: #333;
+    padding: 20px;
+  }
+
+
+#menu ul {
+    display: flex;
+    justify-content: center;
+    background-color: #0077cc;
+    padding: 15px 0;
+    list-style: none;
+}
+
+#menu ul li {
+    margin: 0 15px;
+}
+
+#menu ul li a {
+    color: white;
+    text-decoration: none;
+    font-weight: 600;
+    padding: 8px 15px;
+    border-radius: 5px;
+    transition: background-color 0.3s;
+}
+
+#menu ul li a:hover,
+#menu ul li a.ativo {
+    background-color: #005fa3;
+}
+
+
+.principal {
+    display: flex;
+    align-items: center;
+    margin: 30px 0;
+    gap: 30px;
+}
+
+.secao_logo img {
+    width: 150px;
+    object-fit: cover;
+}
+
+.secao_titulo h1 {
+    font-size: 48px;
+    color: #0077cc;
+    margin-bottom: 8px;
+}
+
+.secao_titulo h2 {
+    font-size: 24px;
+    color: #33aa88;
+    font-weight: 400;
+}
+
+
+.slogan {
+    background-color: #0077cc;
+    color: white;
+    padding: 15px 0;
+    text-align: center;
+    font-size: 32px;
+    font-weight: 600;
+    margin-bottom: 30px;
+}
+
+
+form {
+    max-width: 700px;
+    margin: 0 auto 50px;
+    background-color: #e6f1fb;
+    padding: 30px 40px;
+    border-radius: 12px;
+    box-shadow: 0 0 15px rgba(0, 119, 204, 0.3);
+    font-size: 18px;
+    color: #333;
+}
+
+form h1 {
+    font-size: 32px;
+    color: #0077cc;
+    margin-bottom: 25px;
+    text-align: center;
+}
+
+label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 600;
+    color: #005fa3;
+    margin-top: 20px;
+}
+
+input[type="text"],
+input[type="tel"],
+input[type="email"],
+textarea {
+    width: 100%;
+    padding: 12px 15px;
+    font-size: 16px;
+    border: 2px solid #a0c4ff;
+    border-radius: 8px;
+    transition: border-color 0.3s, box-shadow 0.3s;
+    resize: vertical;
+    font-family: inherit;
+}
+
+input[type="text"]:focus,
+input[type="tel"]:focus,
+input[type="email"]:focus,
+textarea:focus {
+    border-color: #33aa88;
+    box-shadow: 0 0 8px #33aa88;
+    outline: none;
+}
+
+textarea {
+    min-height: 120px;
+}
+
+.enviar {
+    margin-top: 30px;
+    background-color: #12b62d;
+    border: none;
+    color: white;
+    font-weight: 700;
+    font-size: 20px;
+    padding: 15px 0;
+    width: 100%;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.enviar:hover {
+    background-color: #0e8a22;
+}
+
+
+footer {
+    text-align: center;
+    padding: 15px 10px;
+    background-color: #f0f0f0;
+    color: #555;
+    font-size: 14px;
+    margin-top: 40px;
+}
+
+hr {
+    margin: 40px 0;
+    border: none;
+    border-top: 1px solid #ccc;
+    width: 95%;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.fale_conosco {
+    text-align: center;
+    margin-top: 50px;
+}
+
+.fale_conosco h2 {
+    font-size: 24px;
+    margin-bottom: 20px;
+    color: #333;
+}
+
+.fale_conosco p {
+    font-size: 16px;
+    margin-bottom: 30px;
+    color: #555;
+}
+
+.icones_redes {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.secao_redes img {
+    width: 50px; 
+    height: 50px; 
+    object-fit: cover;
+    border-radius: 8px;
+    transition: transform 0.3s ease-in-out;
+}
+
+.secao_redes img:hover {
+    transform: scale(1.1); 
+}
